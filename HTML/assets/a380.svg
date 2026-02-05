@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="800" fill="url(#skyGrad5)"/>
+  <!-- clouds -->
+  <ellipse cx="200" cy="140" rx="100" ry="50" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="1250" cy="220" rx="130" ry="60" fill="#ffffff" opacity="0.8"/>
+  <!-- aircraft silhouette (A380 - massive double-deck) -->
+  <g transform="translate(320, 350)">
+    <!-- upper deck fuselage -->
+    <rect x="-110" y="-45" width="220" height="35" rx="6" fill="#00205b"/>
+    <!-- lower deck fuselage -->
+    <rect x="-140" y="0" width="280" height="40" rx="8" fill="#00205b"/>
+    <!-- wings (massive) -->
+    <ellipse cx="0" cy="10" rx="260" ry="35" fill="#00205b"/>
+    <!-- tail (large) -->
+    <polygon points="145,20 180,40 180,-20" fill="#00205b"/>
+    <!-- cockpit window (upper deck) -->
+    <circle cx="-95" cy="-25" r="10" fill="#87CEEB"/>
+    <!-- four engines shown -->
+    <circle cx="-130" cy="50" r="7" fill="#444"/>
+    <circle cx="-50" cy="50" r="7" fill="#444"/>
+    <circle cx="50" cy="50" r="7" fill="#444"/>
+    <circle cx="130" cy="50" r="7" fill="#444"/>
+  </g>
+  <text x="700" y="750" font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#00205b" text-anchor="middle">Airbus A380 — World's largest passenger airliner</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="800" fill="url(#skyGrad3)"/>
+  <!-- clouds -->
+  <ellipse cx="150" cy="120" rx="70" ry="35" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="1200" cy="250" rx="110" ry="50" fill="#ffffff" opacity="0.8"/>
+  <!-- aircraft silhouette (A330 - wider) -->
+  <g transform="translate(350, 370)">
+    <!-- fuselage (wider than A320) -->
+    <ellipse cx="0" cy="0" rx="150" ry="45" fill="#00205b"/>
+    <!-- wings (larger) -->
+    <ellipse cx="0" cy="0" rx="230" ry="32" fill="#00205b"/>
+    <!-- tail -->
+    <polygon points="120,15 150,30 150,-30" fill="#00205b"/>
+    <!-- dual engines shown by darker spots -->
+    <circle cx="-50" cy="50" r="6" fill="#444"/>
+    <circle cx="50" cy="50" r="6" fill="#444"/>
+    <!-- cockpit window -->
+    <circle cx="-115" cy="-8" r="10" fill="#87CEEB"/>
+  </g>
+  <text x="700" y="750" font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#00205b" text-anchor="middle">Airbus A330 — Long-haul workhorse</text>
+</svg>

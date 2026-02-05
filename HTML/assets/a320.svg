@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="800" fill="url(#skyGrad2)"/>
+  <!-- clouds -->
+  <ellipse cx="300" cy="180" rx="90" ry="45" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="1050" cy="150" rx="120" ry="55" fill="#ffffff" opacity="0.85"/>
+  <!-- aircraft silhouette (A320) -->
+  <g transform="translate(400, 380)">
+    <!-- fuselage -->
+    <ellipse cx="0" cy="0" rx="130" ry="38" fill="#00205b"/>
+    <!-- wings -->
+    <ellipse cx="0" cy="0" rx="200" ry="28" fill="#00205b"/>
+    <!-- tail -->
+    <polygon points="110,12 135,25 135,-25" fill="#00205b"/>
+    <!-- cockpit window -->
+    <circle cx="-100" cy="-6" r="9" fill="#87CEEB"/>
+    <!-- landing gear -->
+    <rect x="-20" y="40" width="8" height="30" fill="#333"/>
+    <rect x="15" y="45" width="6" height="25" fill="#333"/>
+  </g>
+  <text x="700" y="750" font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#00205b" text-anchor="middle">Airbus A320 — World's best-seller</text>
+</svg>

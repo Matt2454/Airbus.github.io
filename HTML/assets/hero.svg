@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#e9f0fb"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="800" fill="url(#g)"/>
+  <g fill="#00205b" opacity="0.06">
+    <circle cx="200" cy="200" r="160" />
+    <circle cx="900" cy="300" r="220" />
+  </g>
+  <text x="60" y="420" font-family="Inter, Arial, sans-serif" font-size="56" fill="#00205b">Aerospace fleet — concept image</text>
+</svg>

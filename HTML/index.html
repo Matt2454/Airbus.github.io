@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Pioneering sustainable aerospace for a safe and united world. Commercial aircraft, space systems, and solutions.">
+  <meta property="og:title" content="Airbus — Aircraft &amp; Aerospace Solutions">
+  <meta property="og:description" content="Explore our fleet of commercial aircraft, defense platforms, and space systems.">
+  <meta property="og:type" content="website">
+  <title>Airline Manufacturer — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    :root{ --max-w:1200px; --brand:#00205b }
+    /* Fluid container and spacing */
+    .container{ width:clamp(300px,90%,var(--max-w)); margin:0 auto; padding:0 1rem }
+    /* Hero: stack on small, side-by-side on larger screens */
+    .hero{ display:grid; grid-template-columns:1fr; gap:1rem; align-items:center; padding:2rem 0 }
+    .hero-inner{ display:flex; flex-direction:column; gap:.75rem }
+    .hero-media img{ width:100%; height:clamp(220px,40vh,420px); object-fit:cover; border-radius:10px; box-shadow:0 14px 32px rgba(7,16,51,0.06) }
+    @media(min-width:900px){ .hero{ grid-template-columns: 1fr 420px; align-items:center } .hero-inner{ align-self:center } }
+
+    /* Flexible product & website grids */
+    .product-grid, .websites-grid{ display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)) }
+
+    /* Cards: smooth hover and fluid sizing */
+    .card{ transition:transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s; will-change:transform }
+    .card:hover{ transform:translateY(-6px); box-shadow:0 16px 36px rgba(7,16,51,0.08) }
+
+    /* Buttons: subtle motion */
+    .btn{ transition:transform .18s ease, box-shadow .18s ease }
+    .btn:hover{ transform:translateY(-3px) }
+
+    /* News grid responsive */
+    .news-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="logo-link" aria-label="home">
+          <img id="logoImg" src="assets/Airbus_logo_1.png" alt="Airbus logo" style="height:44px;display:block;"/>
+        </a>
+      </div>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mainNav">menu</button>
+      <nav id="mainNav" class="nav" aria-label="primary">
+        <ul>
+          <li><a href="#careers">careers</a></li>
+          <li><a href="#suppliers">suppliers</a></li>
+          <li><a href="#newsroom">newsroom</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-inner container">
+        <h1 class="hero-title" data-sentence>pioneering sustainable aerospace for a safe and united world</h1>
+        <p class="hero-lead" data-sentence>designing, manufacturing and supporting commercial aircraft, military platforms, helicopters and space systems.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#products">discover products</a>
+          <a class="btn ghost" href="#newsroom">latest news</a>
+        </div>
+      </div>
+      <figure class="hero-media" aria-hidden="true">
+        <!-- hero will use local asset if available -->
+        <img class="reveal" src="assets/Airbus fleet_1.png" alt="fleet" onerror="this.src='https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=1400&auto=format&fit=crop'"/>
+      </figure>
+    </section>
+
+    <section id="products" class="container products">
+      <h2 class="section-title">our products</h2>
+      <p class="section-lead">fixed-wing, helicopters and space systems — grouped by usage.</p>
+
+      <div class="product-grid">
+        <article class="card">
+          <h3>commercial</h3>
+          <p>passenger and freighter aircraft designed for efficiency and comfort.</p>
+          <p><a href="products.html" style="color:#00205b;font-weight:600">Browse aircraft &rarr;</a></p>
+        </article>
+      </div>
+
+      <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid #eef2f7;">
+        <h3 style="margin-bottom:1rem">featured aircraft</h3>
+        <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr))">
+          <article class="card">
+            <h4 style="font-size:1.1rem">A220</h4>
+            <p style="font-size:0.9rem">regional jet</p>
+            <p><a href="a220.html" style="color:#00205b;font-size:0.9rem">details →</a></p>
+          </article>
+          <article class="card">
+            <h4 style="font-size:1.1rem">A320</h4>
+            <p style="font-size:0.9rem">narrowbody</p>
+            <p><a href="a320.html" style="color:#00205b;font-size:0.9rem">details →</a></p>
+          </article>
+          <article class="card">
+            <h4 style="font-size:1.1rem">A330</h4>
+            <p style="font-size:0.9rem">wide-body</p>
+            <p><a href="a330.html" style="color:#00205b;font-size:0.9rem">details →</a></p>
+          </article>
+          <article class="card">
+            <h4 style="font-size:1.1rem">A350</h4>
+            <p style="font-size:0.9rem">flagship</p>
+            <p><a href="a350.html" style="color:#00205b;font-size:0.9rem">details →</a></p>
+          </article>
+          <article class="card">
+            <h4 style="font-size:1.1rem">A380</h4>
+            <p style="font-size:0.9rem">superjumbo</p>
+            <p><a href="a380.html" style="color:#00205b;font-size:0.9rem">details →</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="websites" class="container websites">
+      <h2 class="section-title">related websites</h2>
+      <p class="section-lead">quick links to trusted aerospace and research sites. (opens in new tab)</p>
+      <div class="websites-grid">
+        <a class="site-card" href="https://www.airbus.com" target="_blank" rel="noopener noreferrer">
+          <div class="site-thumb" style="background-image:url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=800&auto=format&fit=crop')"></div>
+          <div class="site-info"><strong>Airbus</strong><span>manufacturer</span></div>
+        </a>
+        <a class="site-card" href="https://www.nasa.gov" target="_blank" rel="noopener noreferrer">
+          <div class="site-thumb" style="background-image:url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=800&auto=format&fit=crop')"></div>
+          <div class="site-info"><strong>NASA</strong><span>space research</span></div>
+        </a>
+        <a class="site-card" href="https://www.esa.int" target="_blank" rel="noopener noreferrer">
+          <div class="site-thumb" style="background-image:url('assets/ESA_1.png')"></div>
+          <div class="site-info"><strong>ESA</strong><span>european space agency</span></div>
+        </a>
+        <a class="site-card" href="https://www.boeing.com" target="_blank" rel="noopener noreferrer">
+          <div class="site-thumb" style="background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop')"></div>
+          <div class="site-info"><strong>Boeing</strong><span>industry partner</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="newsroom" class="container news">
+      <h2 class="section-title">newsroom</h2>
+      <div class="news-grid" id="newsGrid">
+      </div>
+      <p class="news-actions"><a class="btn" href="#">view full newsroom</a></p>
+    </section>
+
+    <section id="careers" class="container careers">
+      <h2 class="section-title">careers</h2>
+      <p class="section-lead">join us — engineering, manufacturing, digital, supply chain, operations and more.</p>
+      <div class="careers-grid">
+        <div class="kf">157,000 <span>employees</span></div>
+        <div class="kf">160+ <span>nationalities</span></div>
+        <div class="kf">180 <span>locations</span></div>
+      </div>
+      <p style="margin-top:1.5rem;color:#6b7280;">We invest in talent development, offer competitive benefits, and foster a culture of innovation and sustainability across all roles.</p>
+    </section>
+
+    <!-- investors section removed per request -->
+
+    <section id="suppliers" class="container suppliers">
+      <h2 class="section-title">suppliers</h2>
+      <p class="section-lead">become part of our supply chain — high standards, sustainability and innovation.</p>
+      <div class="supplier-grid">
+        <div class="supplier-card">becoming a supplier</div>
+        <div class="supplier-card">procurement &amp; policies</div>
+        <div class="supplier-card">sustainability &amp; compliance</div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2 class="section-title">get in touch</h2>
+      <p class="section-lead">Have questions? We'd love to hear from you.</p>
+      <form class="contact-form">
+        <label for="name">name *</label>
+        <input id="name" type="text" placeholder="Your name" required>
+
+        <label for="email">email *</label>
+        <input id="email" type="email" placeholder="your@email.com" required>
+
+        <label for="message">message *</label>
+        <textarea id="message" placeholder="Your message here..." required></textarea>
+
+        <button type="submit">send message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>company</h4>
+        <ul>
+          <li><a href="#products">products</a></li>
+          <li><a href="#careers">careers</a></li>
+          <li><a href="#suppliers">suppliers</a></li>
+        </ul>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/company/airbus" target="_blank" rel="noopener noreferrer" title="LinkedIn">in</a>
+          <a href="https://twitter.com/airbus" target="_blank" rel="noopener noreferrer" title="Twitter">𝕏</a>
+          <a href="https://www.youtube.com/@airbus" target="_blank" rel="noopener noreferrer" title="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>support</h4>
+        <ul>
+          <li><a href="#newsroom">newsroom</a></li>
+          <li><a href="#contact">contact</a></li>
+          <li><a href="#">customer care</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>legal</h4>
+        <ul>
+          <li><a href="#">privacy policy</a></li>
+          <li><a href="#">terms of use</a></li>
+          <li><a href="#">cookie policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2026 Airbus-style manufacturer. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <button id="scrollTop" title="back to top">↑</button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="800" fill="url(#skyGrad4)"/>
+  <!-- clouds -->
+  <ellipse cx="250" cy="200" rx="85" ry="42" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="1150" cy="180" rx="95" ry="48" fill="#ffffff" opacity="0.85"/>
+  <!-- aircraft silhouette (A350 - sleek modern design) -->
+  <g transform="translate(380, 365)">
+    <!-- fuselage (elegant) -->
+    <path d="M -140 -8 Q 0 -12 140 -6 L 130 8 Q 0 12 -140 8 Z" fill="#00205b"/>
+    <!-- wings (swept, elegant) -->
+    <path d="M -80 0 Q -180 -25 -250 -18 L -200 25 Q -100 20 0 20 L 200 25 Q 100 20 250 18 L 180 -25 Q 80 -20 0 -20 Z" fill="#00205b"/>
+    <!-- tail (modern) -->
+    <polygon points="135,8 160,25 160,-18" fill="#00205b"/>
+    <!-- cockpit window (large) -->
+    <circle cx="-105" cy="-4" r="11" fill="#87CEEB"/>
+    <!-- composite detail lines -->
+    <line x1="-60" y1="5" x2="60" y2="5" stroke="#444" stroke-width="1" opacity="0.5"/>
+  </g>
+  <text x="700" y="750" font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#00205b" text-anchor="middle">Airbus A350 — Ultra-long-haul flagship</text>
+</svg>
